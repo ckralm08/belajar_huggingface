@@ -25,7 +25,7 @@ document.getElementById('btnHitung').addEventListener('click', async () => {
     try {
         // CATATAN: Ganti URL ini dengan URL Hugging Face pada saat melakukan deploy
         // Contoh: "https://username-nama-space.hf.space/calculate"
-        const BACKEND_URL = "https://artmealmsyh-artme.hf.space"; 
+        const BACKEND_URL = "https://artmealmsyh-artme.hf.space/calculate"; 
 
         // 3. Lakukan request POST ke Backend Python
         const response = await fetch(BACKEND_URL, {
